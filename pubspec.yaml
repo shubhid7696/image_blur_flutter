@@ -1,0 +1,40 @@
+name: img_edito_rust
+description: >-
+  Cross-platform Flutter plugin wrapping the image_blur Rust library for fast
+  blur, brush strokes, rotate, crop, undo, reset, and export via FFI and WebAssembly.
+version: 0.1.0
+repository: https://github.com/shubhid7696/image_blur_flutter
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.3.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_rust_bridge: ^2.13.0
+  flutter_web_plugins:
+    sdk: flutter
+  material_ui: ^1.1.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        ffiPlugin: true
+      ios:
+        ffiPlugin: true
+      linux:
+        ffiPlugin: true
+      macos:
+        ffiPlugin: true
+      windows:
+        ffiPlugin: true
+      web:
+        pluginClass: ImgEditoRustWeb
+        fileName: img_edito_rust_web.dart
